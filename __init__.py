@@ -50,6 +50,6 @@ NODE_DISPLAY_NAME_MAPPINGS = {
 }
 
 # Version information
-__version__ = "1.0.7"
+__version__ = "1.1.0"
 
 print(f"✅ ComfyUI-Qwen-TTS v{__version__} loaded")
